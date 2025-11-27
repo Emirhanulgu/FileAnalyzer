@@ -1,0 +1,33 @@
+[27.11.2025 14:37:18] Application started.
+[27.11.2025 14:37:26] Selected file: C:\Users\efece\Desktop\FileAnalyzer\03155230_10-C__BYTYN_HYKAYELER.pdf
+[27.11.2025 14:37:29] Analysis started.
+[27.11.2025 14:37:37] PDF report created: C:\Users\efece\Desktop\FileAnalyzer\KelimeAnaliz_Raporlari\03155230_10-C__BYTYN_HYKAYELER_analiz_20251127_143737.pdf
+[27.11.2025 14:37:37] Analysis finished successfully.
+[27.11.2025 14:40:06] Application started.
+[27.11.2025 14:40:10] Selected file: C:\Users\efece\Desktop\FileAnalyzer\03155230_10-C__BYTYN_HYKAYELER.pdf
+[27.11.2025 14:40:11] Analysis started.
+[27.11.2025 14:41:25] Application started.
+[27.11.2025 14:41:34] Selected file: C:\Users\efece\AppData\Local\Discord\Update.exe
+[27.11.2025 14:41:34] Read error: System.NotSupportedException: This file type is not supported.
+   konum: Program.ReadContentByExtension(String path, String ext) C:\Users\efece\source\repos\FileAnalyzer\FileAnalyzer\Program.cs içinde: satır 168
+   konum: Program.Main(String[] args) C:\Users\efece\source\repos\FileAnalyzer\FileAnalyzer\Program.cs içinde: satır 39
+[27.11.2025 14:41:43] Application started.
+[27.11.2025 14:41:48] Selected file: C:\Users\efece\AppData\Local\Programs\Qoder\Qoder.exe
+[27.11.2025 14:41:48] Read error: System.NotSupportedException: This file type is not supported.
+   konum: Program.ReadContentByExtension(String path, String ext) C:\Users\efece\source\repos\FileAnalyzer\FileAnalyzer\Program.cs içinde: satır 168
+   konum: Program.Main(String[] args) C:\Users\efece\source\repos\FileAnalyzer\FileAnalyzer\Program.cs içinde: satır 39
+[27.11.2025 14:43:15] Application started.
+[27.11.2025 14:43:18] Selected file: C:\Users\efece\Desktop\AÇIK BIRAKMA.txt
+[27.11.2025 14:43:18] Content empty after reading.
+[27.11.2025 14:45:28] Application started.
+[27.11.2025 14:45:45] Selected file: C:\Users\efece\Desktop\Trex staj projeleri\Emirhan Ülgü trex_resarch\README.md
+[27.11.2025 14:45:45] Read error: System.NotSupportedException: This file type is not supported.
+   konum: Program.ReadContentByExtension(String path, String ext) C:\Users\efece\source\repos\FileAnalyzer\FileAnalyzer\Program.cs içinde: satır 162
+   konum: Program.Main(String[] args) C:\Users\efece\source\repos\FileAnalyzer\FileAnalyzer\Program.cs içinde: satır 39
+[27.11.2025 14:45:53] Application started.
+[27.11.2025 14:46:00] Selected file: C:\Users\efece\Desktop\FileAnalyzer\03155230_10-C__BYTYN_HYKAYELER.pdf
+[27.11.2025 14:46:01] Analysis started.
+[27.11.2025 14:47:01] Application started.
+[27.11.2025 14:47:05] Selected file: C:\Users\efece\Desktop\FileAnalyzer\03155230_10-C__BYTYN_HYKAYELER.pdf
+[27.11.2025 14:47:06] Analysis started.
+[27.11.2025 14:47:10] Analysis finished successfully.
