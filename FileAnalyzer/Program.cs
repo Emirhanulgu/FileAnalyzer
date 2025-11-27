@@ -52,6 +52,10 @@ class Program
                 return;
             }
 
+
+
+            //COMMİT DENEME
+
             // ANALYSIS
             Console.WriteLine("\n=== Analiz Başlıyor ===\n");
             Logger("Analysis started.");
